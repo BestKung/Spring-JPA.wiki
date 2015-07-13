@@ -2,4 +2,5 @@ Welcome to the Spring-JPA wiki!
   
 Entity Relationshif
 
-![](![](http://www.mx7.com/view2/yt5cyqwV9XcItCw4))
+
+![](http://image.free.in.th/v/2013/ih/150713122539.PNG)
