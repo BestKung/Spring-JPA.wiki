@@ -2,4 +2,4 @@ Welcome to the Spring-JPA wiki!
   
 Entity Relationshif
 
-<img>http://www.mx7.com/view2/yt5cyqwV9XcItCw4</img>
+`<image src="http://www.mx7.com/view2/yt5cyqwV9XcItCw4"></image>`
